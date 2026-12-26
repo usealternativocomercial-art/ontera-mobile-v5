@@ -1,0 +1,11 @@
+.git
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+__pycache__
+**/__pycache__
+*.pyc
+tests
+*.log
+*.zip
