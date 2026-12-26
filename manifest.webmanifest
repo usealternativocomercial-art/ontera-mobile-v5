@@ -1,0 +1,18 @@
+{
+  "id": "/",
+  "name": "ONTERA V5.0 MOBILE",
+  "short_name": "ONTERA",
+  "description": "Gestão de empréstimos, contratos e controle financeiro",
+  "lang": "pt-BR",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "background_color": "#f0f4f8",
+  "theme_color": "#142b49",
+  "icons": [
+    {"src":"/pwa/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"/pwa/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+    {"src":"/pwa/icon-maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ]
+}
